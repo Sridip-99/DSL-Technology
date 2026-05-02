@@ -2,7 +2,7 @@
 
 A modern, high-performance web application for **DSL Technology**, a Kolkata-based service provider specializing in CCTV installation, electronics repair, and custom audio solutions.
 
-![DSL Technology Logo](public/logo.webp)
+![DSL Technology Logo](https://raw.githubusercontent.com/Sridip-99/DSL-Technology/refs/heads/main/public/logo.png)
 
 ## 🚀 Overview
 
