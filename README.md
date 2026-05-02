@@ -1,16 +1,78 @@
-# React + Vite
+# DSL Technology - Professional Security & Electronics Solutions
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, high-performance web application for **DSL Technology**, a Kolkata-based service provider specializing in CCTV installation, electronics repair, and custom audio solutions.
 
-Currently, two official plugins are available:
+![DSL Technology Logo](public/logo.webp)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Overview
 
-## React Compiler
+This project is a premium multi-page Single Page Application (SPA) built with **React** and **Vite**. It features a dynamic user experience with fluid animations, interactive pricing estimators, and a fully responsive design tailored for industrial and residential clients.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Tech Stack
 
-## Expanding the ESLint configuration
+- **Frontend**: React 19
+- **Bundler**: Vite
+- **Styling**: Vanilla CSS (Premium Custom Design System) + Tailwind CSS 4.0
+- **Animations**: Framer Motion
+- **Routing**: React Router 7
+- **Icons**: Custom SVG Icons & Phosphor Icons
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## ✨ Key Features
+
+- **Dynamic Pricing Estimator**: Interactive calculator for CCTV installations, Audio rentals, and IT repairs.
+- **Project Showcase**: Filterable gallery of completed works with linear motion transitions.
+- **Premium UI/UX**:
+  - Glassmorphism Navbar with scroll detection.
+  - Custom SVG Clip-path Hero sections.
+  - Scroll-triggered reveal animations.
+- **Multi-page Architecture**: Separate pages for Home, About, Services, Projects, Plans, and Legal (Privacy/Terms).
+- **Environment Driven**: Centralized management of contact info (Email, Phone, WhatsApp) via `.env`.
+- **Responsive Design**: Optimized experience across all devices (Desktop, Tablet, Mobile).
+
+## 📂 Project Structure
+
+```text
+src/
+├── assets/           # Media assets (Images, SVGs)
+├── components/       # Reusable UI components (Navbar, Footer, Section-wrappers)
+├── pages/            # Page-level components
+│   ├── Home.jsx      # Landing page
+│   ├── Service.jsx   # Detailed services list
+│   ├── Plans.jsx     # Dynamic pricing estimator
+│   └── ...           # Legal and informational pages
+├── App.jsx           # Main router & app entry
+├── index.css         # Global styles & Design System tokens
+└── main.jsx          # React DOM mounting
+```
+
+## ⚙️ Local Setup
+
+1. **Clone the repository**:
+   ```bash
+   git clone <repository-url>
+   ```
+
+2. **Install dependencies**:
+   ```bash
+   npm install
+   ```
+
+3. **Configure Environment Variables**:
+   Create a `.env` file in the root directory and add:
+   ```env
+   VITE_EMAIL_ID=your-email@example.com
+   VITE_PHONE_NO=your-phone-number
+   VITE_WHATSAPP_NO=your-whatsapp-number
+   ```
+
+4. **Run the development server**:
+   ```bash
+   npm run dev
+   ```
+
+## 📄 License
+
+This project is private and proprietary. All rights reserved by DSL Technology.
+
+---
+Built with ❤️ by Sridip Tah.
