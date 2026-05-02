@@ -1,0 +1,129 @@
+.plans {
+  padding: 100px 0;
+  background: var(--color-white);
+}
+
+.plans-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.main-plan-card {
+  background: var(--color-sky);
+  border-radius: var(--radius-lg);
+  padding: 60px;
+  color: var(--color-white);
+}
+
+.badge-light {
+  background: rgba(255, 255, 255, 0.2);
+  padding: 4px 12px;
+  border-radius: 100px;
+  font-size: 12px;
+  font-weight: 600;
+  margin-bottom: 24px;
+  display: inline-block;
+}
+
+.plan-header .price {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 40px;
+}
+
+.plan-header h3 {
+  font-size: 32px;
+}
+
+.plan-header .price span {
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.plan-header .price span span {
+  font-size: 16px;
+  font-weight: 400;
+  opacity: 0.8;
+}
+
+.plan-features {
+  list-style: none;
+  margin-bottom: 40px;
+}
+
+.plan-features li {
+  margin-bottom: 12px;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.plan-features li::before {
+  content: '✓';
+  font-weight: 700;
+}
+
+.btn-white {
+  width: 100%;
+  padding: 16px;
+  background: var(--color-midnight);
+  color: var(--color-white);
+  border-radius: 100px;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.btn-white:hover {
+  background: var(--color-white);
+  color: var(--color-midnight);
+}
+
+.plan-info h2 {
+  font-size: 36px;
+  margin-bottom: 24px;
+  line-height: 1.2;
+}
+
+.plan-info p {
+  color: var(--color-slate);
+  margin-bottom: 40px;
+}
+
+.mini-plans {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.mini-plan {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px 32px;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  border-radius: 100px;
+}
+
+.mini-plan span {
+  font-weight: 600;
+  color: var(--color-midnight);
+}
+
+.btn-outline {
+  padding: 8px 20px;
+  background: var(--color-midnight);
+  color: var(--color-white);
+  border-radius: 100px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+@media (max-width: 992px) {
+  .plans-grid {
+    grid-template-columns: 1fr;
+  }
+}

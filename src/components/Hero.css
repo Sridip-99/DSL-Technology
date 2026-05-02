@@ -1,0 +1,408 @@
+.hero {
+  padding-top: 100px;
+  padding-bottom: 40px;
+  background: var(--color-white);
+}
+
+.hero-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+.hero-slider {
+  position: relative;
+  width: 100%;
+  height: 600px;
+  overflow: hidden;
+  background: var(--color-midnight);
+  clip-path: url(#heroClipDesktop);
+  z-index: 2;
+}
+
+.slide {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  transition: opacity 1s ease-in-out;
+  display: flex;
+  align-items: center;
+}
+
+.slide-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  transform: scale(1.1) translateZ(0);
+  transition: transform 5s linear;
+  z-index: -1;
+  will-change: transform;
+  backface-visibility: hidden;
+}
+
+.slide-bg::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to right, rgba(0, 0, 0, 0.8) 0%, rgba(0, 0, 0, 0.4) 50%, transparent 100%);
+  pointer-events: none;
+}
+
+.slide.active {
+  opacity: 1;
+  z-index: 1;
+}
+
+.slide.active .slide-bg {
+  transform: scale(1);
+}
+
+.slide-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  padding: 80px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+/* Services Badge */
+.services-badge {
+  position: absolute;
+  top: 0;
+  left: 0;
+  background: #A0D8EF;
+  width: 260px;
+  height: 100px;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  border-radius: 20px;
+  z-index: 10;
+  border: 2.5px solid var(--color-midnight);
+}
+
+.badge-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  gap: 15px;
+}
+
+.badge-content span {
+  color: var(--color-midnight);
+  font-weight: 800;
+  font-size: 24px;
+  line-height: 1.1;
+}
+
+.arrow-box {
+  width: 56px;
+  height: 56px;
+  background: var(--color-midnight);
+  color: var(--color-white);
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.arrow-box svg {
+  transform: rotate(45deg);
+  width: 28px;
+  height: 28px;
+  transition: all 0.3s ease-in-out;
+}
+
+.services-badge:hover svg {
+  transform: rotate(0deg);
+}
+
+/* Slide Content */
+.slide-content {
+  max-width: 850px;
+  margin-bottom: 20px;
+}
+
+.slide-content h1 {
+  font-size: 44px;
+  color: var(--color-white);
+  line-height: 0.95;
+  margin-bottom: 24px;
+  font-weight: 900;
+  letter-spacing: -2px;
+}
+
+.slide-content h1 span {
+  display: block;
+}
+
+.slide-content p {
+  font-size: 18px;
+  color: var(--color-white);
+  opacity: 0.8;
+  margin-bottom: 45px;
+  max-width: 650px;
+  line-height: 1.4;
+  font-weight: 500;
+}
+
+.btn-contact {
+  padding: 10px 28px;
+  background: transparent;
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 2px solid var(--color-white);
+  color: var(--color-white);
+  border-radius: 100px;
+  font-weight: 700;
+  font-size: 22px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: fit-content;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+
+.btn-icon {
+  width: 24px;
+  height: 24px;
+  transition: transform 0.3s ease-in-out;
+}
+
+.btn-contact:hover {
+  background: var(--color-white);
+  color: var(--color-midnight);
+}
+
+.btn-contact:hover .btn-icon {
+  transform: translateX(5px);
+}
+
+/* Slider Controls (Bottom Right) */
+.slider-controls {
+  position: absolute;
+  bottom: -2px;
+  right: 5px;
+  width: 120px;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 20px 0 0 0;
+  z-index: 10;
+}
+
+.slider-indicators {
+  display: flex;
+  gap: 15px;
+}
+
+.indicator {
+  width: 18px;
+  height: 18px;
+  border: 3px solid var(--color-midnight);
+  border-radius: 50%;
+  cursor: pointer;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.indicator.active {
+  background: var(--color-midnight);
+  transform: scale(1.15);
+}
+
+/* Animations */
+.animate-text {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.active .animate-text {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.delay-1 {
+  transition-delay: 0.2s;
+}
+
+.delay-2 {
+  transition-delay: 0.4s;
+}
+
+@media (max-width: 1200px) {
+  .hero-slider {
+    height: 550px;
+  }
+
+  .slide-content h1 {
+    font-size: 38px;
+    letter-spacing: -1px;
+  }
+
+  .services-badge {
+    width: 220px;
+    height: 85px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .hero-slider {
+    height: 500px;
+    clip-path: url(#heroClipTablet);
+  }
+
+  .slide-overlay {
+    padding: 60px;
+  }
+
+  .slide-content {
+    max-width: 600px;
+  }
+
+  .slide-content h1 {
+    font-size: 34px;
+  }
+
+  .slide-content p {
+    font-size: 16px;
+    margin-bottom: 30px;
+  }
+
+  .services-badge {
+    width: 180px;
+    height: 70px;
+  }
+
+  .badge-content span {
+    font-size: 16px;
+  }
+
+  .arrow-box {
+    width: 40px;
+    height: 40px;
+  }
+
+  .slider-controls {
+    width: 100px;
+    height: 60px;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero {
+    padding-top: 100px;
+  }
+
+  .hero-slider {
+    height: 400px;
+    clip-path: url(#heroClipTablet);
+  }
+
+  .slide-overlay {
+    padding: 40px;
+  }
+
+  .slide-content h1 {
+    font-size: 28px;
+  }
+
+  .slide-content p {
+    font-size: 14px;
+    margin-bottom: 25px;
+  }
+
+  .btn-contact {
+    padding: 8px 16px;
+    font-size: 14px;
+  }
+
+  .services-badge {
+    width: 150px;
+    height: 60px;
+    outline: 5px solid #fff;
+  }
+
+  .badge-content span {
+    font-size: 14px;
+  }
+
+  .arrow-box {
+    width: 35px;
+    height: 35px;
+  }
+
+  .slider-controls {
+    width: 80px;
+    height: 50px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-slider {
+    height: 350px;
+    clip-path: url(#heroClipMobile);
+  }
+
+  .slide-overlay {
+    padding: 30px;
+  }
+
+  .slide-content h1 {
+    font-size: 22px;
+  }
+
+  .slide-content p {
+    display: -webkit-box;
+    line-clamp: 2;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  .services-badge {
+    width: 130px;
+    height: 55px;
+    padding: 0 10px;
+  }
+
+  .badge-content {
+    gap: 5px;
+  }
+
+  .badge-content span {
+    font-size: 12px;
+  }
+
+  .arrow-box {
+    width: 30px;
+    height: 30px;
+  }
+
+  .slider-controls {
+    width: 70px;
+    height: 40px;
+  }
+
+  .indicator {
+    width: 10px;
+    height: 10px;
+  }
+}

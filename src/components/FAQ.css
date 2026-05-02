@@ -1,0 +1,103 @@
+.faq {
+  padding: 100px 0;
+  background: var(--color-white);
+}
+
+.faq-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: flex-start;
+}
+
+.faq-image img {
+  width: 100%;
+  border-radius: var(--radius-lg);
+  aspect-ratio: 4/5;
+  object-fit: cover;
+}
+
+.faq-content h2 {
+  font-size: 36px;
+  margin-bottom: 40px;
+  line-height: 1.2;
+}
+
+.accordion {
+  margin-bottom: 40px;
+}
+
+.accordion-item {
+  border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+  padding: 24px 0;
+}
+
+.accordion-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+}
+
+.accordion-header h4 {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.accordion-header .icon {
+  width: 32px;
+  height: 32px;
+  background: var(--color-midnight);
+  color: var(--color-white);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  transition: all 0.3s ease-in-out;
+}
+
+.accordion-item.active .icon {
+  background: var(--color-sky);
+  transform: rotate(180deg);
+}
+
+.accordion-content {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: all 0.3s ease-in-out;
+  overflow: hidden;
+  opacity: 0;
+}
+
+.accordion-item.active .accordion-content {
+  grid-template-rows: 1fr;
+  padding: 16px 0 8px;
+  opacity: 1;
+}
+
+.accordion-content p {
+  min-height: 0;
+  color: var(--color-slate);
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.faq-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px;
+  background: var(--color-frost);
+  border-radius: var(--radius-md);
+}
+
+.faq-footer p {
+  font-weight: 700;
+}
+
+@media (max-width: 992px) {
+  .faq-grid {
+    grid-template-columns: 1fr;
+  }
+}

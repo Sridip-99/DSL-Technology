@@ -1,0 +1,160 @@
+.service-page {
+    width: 100%;
+}
+
+.page-header {
+    background: var(--color-midnight);
+    color: var(--color-white);
+    padding: 160px 0 100px;
+    text-align: center;
+    position: relative;
+}
+
+.page-header h1 {
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    margin-bottom: 20px;
+    letter-spacing: -1px;
+}
+
+.page-header p {
+    font-size: 1.2rem;
+    opacity: 0.8;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.detailed-services {
+    padding: 100px 0;
+    background: var(--color-frost);
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 40px;
+}
+
+.detailed-service-card {
+    background: var(--color-white);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.05);
+    border: 2px solid transparent;
+    transition: all 0.3s ease-in-out;
+    display: flex;
+    flex-direction: column;
+}
+
+.detailed-service-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.1);
+    border: 2px solid var(--color-midnight);
+}
+
+.service-image {
+    position: relative;
+    height: 240px;
+}
+
+.service-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.service-icon-float {
+    position: absolute;
+    bottom: -25px;
+    right: 30px;
+    width: 60px;
+    height: 60px;
+    background: var(--color-sky);
+    border-radius: var(--radius-md);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    outline: 5px solid var(--color-frost);
+    z-index: 2;
+}
+
+.service-card-content {
+    padding: 40px 30px 30px;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.service-card-content h3 {
+    font-size: 1.5rem;
+    color: var(--color-midnight);
+    margin-bottom: 15px;
+}
+
+.service-card-content p {
+    color: var(--color-slate);
+    line-height: 1.6;
+    margin-bottom: 20px;
+    font-size: 0.95rem;
+}
+
+.service-features {
+    list-style: none;
+    margin-bottom: 30px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.service-features li {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--color-midnight);
+    background: rgba(46, 178, 255, 0.1);
+    padding: 5px 12px;
+    border-radius: 50px;
+}
+
+.service-card-content button {
+    margin-top: auto;
+    width: 100%;
+}
+
+.cta-banner {
+    padding: 100px 0;
+    background: linear-gradient(rgba(13, 26, 45, 0.9), rgba(13, 26, 45, 0.9)), url('/hero-bg.png');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: var(--color-white);
+    text-align: center;
+}
+
+.cta-content h2 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.cta-content p {
+    font-size: 1.2rem;
+    opacity: 0.8;
+    margin-bottom: 40px;
+}
+
+.cta-content button {
+    border: 2px solid var(--color-white);
+}
+
+@media (max-width: 768px) {
+    .page-header {
+        padding: 120px 0 80px;
+    }
+
+    .detailed-services {
+        padding: 60px 0;
+    }
+
+    .cta-content h2 {
+        font-size: 2rem;
+    }
+}
