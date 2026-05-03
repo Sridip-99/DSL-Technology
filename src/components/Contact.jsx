@@ -32,6 +32,10 @@ const Contact = () => {
     navigate('/thank-you');
   };
 
+
+  // if screen width is less than 768px then val:y else x (for animation)
+  const val = window.innerWidth < 768 ? 'y' : 'x';
+
   return (
     <section className="contact" id="contact">
       <div className="container">
@@ -110,10 +114,10 @@ const Contact = () => {
           </motion.div>
 
           {/* Right Side: Form Card */}
-          <motion.div 
+          <motion.div
             className="contact-form-card"
-            initial={{ opacity: 0, x: 30 }}
-            whileInView={{ opacity: 1, x: 0 }}
+            initial={{ opacity: 0, val: 30 }}
+            whileInView={{ opacity: 1, val: 0 }}
             viewport={{ once: true, amount: 0.3 }}
             transition={{ duration: 0.8, ease: "easeOut" }}
           >

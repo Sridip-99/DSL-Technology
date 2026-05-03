@@ -3,6 +3,10 @@ import { motion } from 'framer-motion';
 import About from '../components/About';
 import './AboutUs.css';
 
+
+// if screen width is less than 768px then val:y else x (for animation)
+const val = window.innerWidth < 768 ? 'y' : 'x';
+
 const AboutUs = () => {
   return (
     <div className="about-page">
@@ -32,8 +36,8 @@ const AboutUs = () => {
           <div className="details-grid">
             <motion.div 
               className="details-content"
-              initial={{ opacity: 0, y: -30 }}
-              whileInView={{ opacity: 1, y: 0 }}
+              initial={{ opacity: 0, val: -30 }}
+              whileInView={{ opacity: 1, val: 0 }}
               viewport={{ once: true }}
             >
               <h2>Our Mission</h2>
@@ -45,8 +49,8 @@ const AboutUs = () => {
             
             <motion.div 
               className="details-stats"
-              initial={{ opacity: 0, y: 30 }}
-              whileInView={{ opacity: 1, y: 0 }}
+              initial={{ opacity: 0, val: 30 }}
+              whileInView={{ opacity: 1, val: 0 }}
               viewport={{ once: true }}
             >
               <div className="stat-card">
